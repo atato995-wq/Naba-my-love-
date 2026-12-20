@@ -1,69 +1,178 @@
-<!doctype html>
+
+<!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#f8e9ee">
   <title>معنى الحياة ❤️</title>
+
   <style>
     * { box-sizing: border-box; }
+
     body {
-      margin: 0; min-height: 100vh; color: #542d3b;
+      margin: 0;
+      min-height: 100vh;
+      color: #542d3b;
       font-family: Tahoma, Arial, sans-serif;
       background: radial-gradient(circle at top, #fff8fa 0, #f9e9ef 48%, #f1dce5 100%);
-      display: flex; align-items: center; justify-content: center; padding: 22px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 22px;
     }
-    .wrap { width: min(100%, 560px); }
+
+    .wrap {
+      width: min(100%, 560px);
+    }
+
     .card {
-      background: rgba(255,255,255,.88); border: 1px solid #f0d5df;
-      border-radius: 26px; padding: 30px 24px;
+      background: rgba(255,255,255,.88);
+      border: 1px solid #f0d5df;
+      border-radius: 26px;
+      padding: 30px 24px;
       box-shadow: 0 18px 55px rgba(116,55,79,.12);
       text-align: center;
     }
-    .heart { font-size: 34px; margin-bottom: 8px; }
-    h1 { margin: 5px 0 12px; font-size: clamp(23px, 6vw, 30px); }
-    .sub { color: #986879; line-height: 1.9; margin: 0 0 22px; }
+
+    .heart {
+      font-size: 34px;
+      margin-bottom: 8px;
+    }
+
+    h1 {
+      margin: 5px 0 12px;
+      font-size: clamp(23px, 6vw, 30px);
+    }
+
+    .sub {
+      color: #986879;
+      line-height: 1.9;
+      margin: 0 0 22px;
+    }
+
     input {
-      width: 100%; border: 1px solid #e7c6d2; background: #fffafd;
-      border-radius: 14px; padding: 15px; font-size: 22px; text-align: center;
-      letter-spacing: 8px; color: #542d3b; outline: none;
+      width: 100%;
+      border: 1px solid #e7c6d2;
+      background: #fffafd;
+      border-radius: 14px;
+      padding: 15px;
+      font-size: 22px;
+      text-align: center;
+      letter-spacing: 8px;
+      color: #542d3b;
+      outline: none;
     }
-    input:focus { border-color: #bd7891; box-shadow: 0 0 0 3px #f7e4eb; }
+
+    input:focus {
+      border-color: #bd7891;
+      box-shadow: 0 0 0 3px #f7e4eb;
+    }
+
     button {
-      width: 100%; margin-top: 14px; border: 0; border-radius: 14px;
-      padding: 15px; color: white; background: #a95776; font-size: 17px;
-      cursor: pointer; font-weight: bold;
+      width: 100%;
+      margin-top: 14px;
+      border: 0;
+      border-radius: 14px;
+      padding: 15px;
+      color: white;
+      background: #a95776;
+      font-size: 17px;
+      cursor: pointer;
+      font-weight: bold;
     }
-    button:hover { background: #914561; }
-    .error { color: #b13d58; min-height: 24px; margin-top: 12px; }
-    #love { display: none; text-align: center; }
-    .message { font-size: 17px; line-height: 2.15; white-space: pre-line; text-align: right; }
+
+    button:hover {
+      background: #914561;
+    }
+
+    .error {
+      color: #b13d58;
+      min-height: 24px;
+      margin-top: 12px;
+    }
+
+    #love {
+      display: none;
+      text-align: center;
+    }
+
+    .message {
+      font-size: 17px;
+      line-height: 2.15;
+      white-space: pre-line;
+      text-align: right;
+    }
+
     .photo {
-      width: 100%; display: block; margin: 24px auto 0;
-      border-radius: 19px; box-shadow: 0 10px 30px rgba(75,38,52,.16);
+      width: 100%;
+      display: block;
+      margin: 24px auto 0;
+      border-radius: 19px;
+      box-shadow: 0 10px 30px rgba(75,38,52,.16);
     }
-    .end { color: #a95776; font-size: 19px; margin-top: 20px; }
-    .tiny { color: #b78b9b; font-size: 12px; margin-top: 20px; }
+
+    .end {
+      color: #a95776;
+      font-size: 19px;
+      margin-top: 20px;
+    }
+
+    .tiny {
+      color: #b78b9b;
+      font-size: 12px;
+      margin-top: 20px;
+    }
   </style>
 </head>
+
 <body>
+
   <main class="wrap">
+
+    <!-- واجهة رمز الدخول -->
     <section class="card" id="gate">
+
       <div class="heart">♡</div>
+
       <h1>ادخل رمز معنى الحياة لعبدالرحمن</h1>
-      <p class="sub">أكو كلام من گلبي إلك… بس إله مفتاحه الخاص ❤️</p>
+
+      <p class="sub">
+        أكو كلام من گلبي إلك… بس إله مفتاحه الخاص ❤️
+      </p>
+
       <form id="form">
-        <input id="code" type="password" inputmode="numeric" maxlength="6"
-               pattern="[0-9]{6}" autocomplete="one-time-code" aria-label="رمز الدخول"
-               placeholder="••••••" required>
-        <button type="submit">افتحي رسالتي ❤️</button>
+
+        <input
+          id="code"
+          type="password"
+          inputmode="numeric"
+          maxlength="6"
+          pattern="[0-9]{6}"
+          autocomplete="off"
+          aria-label="رمز الدخول"
+          placeholder="••••••"
+          required
+        >
+
+        <button type="submit">
+          افتحي رسالتي ❤️
+        </button>
+
       </form>
+
       <div class="error" id="error"></div>
+
     </section>
 
+
+    <!-- رسالة نبأ -->
     <section class="card" id="love">
+
       <div class="heart">❤️</div>
+
       <h1>إلى نبأ… معنى الحياة الحلو</h1>
+
       <div class="message">ما أعرف إذا أكدر أوصفلج شكد أحبج، لأن كل الكلام يبقى أقل من اللي بگلبي إلج.
 وجودج بحياتي مو شي عابر، إنتِ من أجمل النعم والأشياء الحلوة اللي صارتلي، ومن الناس اللي مجرد وجودهم يخلّي الأيام ألطف وأحلى.
 
@@ -74,36 +183,59 @@
 أريدج تعرفين إنج مو مجرد شخص بحياتي… إنتِ أحلى شي صارلي، ووجودج وحده عنده مكان ما يشبهه أي أحد.
 
 أحبج، وأتمنى تبقين دائماً بخير ومطمئنة، وتشوفين نفسج بعيني مثل ما أشوفج: إنسانة تستاهل كل الحب والحنان بالدنيا.</div>
-      <img class="photo" src="{{ url_for('static', filename='photo.jpeg') }}" alt="صورتنا">
-      <div class="end">إلج وحدج… بكل الحب ❤️</div>
-      <div class="tiny">رسالة من عبدالرحمن</div>
+
+      <!-- الصورة -->
+      <img
+        class="photo"
+        src="photo.jpeg"
+        alt="صورتنا"
+      >
+
+      <div class="end">
+        إلج وحدج… بكل الحب ❤️
+      </div>
+
+      <div class="tiny">
+        رسالة من عبدالرحمن
+      </div>
+
     </section>
+
   </main>
+
+
+  <!-- التحقق من رمز الدخول -->
   <script>
+
     const form = document.getElementById('form');
+
     const codeInput = document.getElementById('code');
+
     const error = document.getElementById('error');
-    form.addEventListener('submit', async (e) => {
+
+    form.addEventListener('submit', function(e) {
+
       e.preventDefault();
-      error.textContent = '';
-      try {
-        const response = await fetch('/unlock', {
-          method: 'POST',
-          headers: {'Content-Type': 'application/json'},
-          body: JSON.stringify({code: codeInput.value})
-        });
-        if (response.ok) {
-          document.getElementById('gate').style.display = 'none';
-          document.getElementById('love').style.display = 'block';
-        } else {
-          error.textContent = 'مو هذا الرمز… حاولي مرة ثانية ❤️';
-          codeInput.value = '';
-          codeInput.focus();
-        }
-      } catch (_) {
-        error.textContent = 'صار خطأ بالاتصال، حاولي مرة ثانية.';
+
+      if (codeInput.value === '112008') {
+
+        document.getElementById('gate').style.display = 'none';
+
+        document.getElementById('love').style.display = 'block';
+
+      } else {
+
+        error.textContent = 'مو هذا الرمز… حاولي مرة ثانية ❤️';
+
+        codeInput.value = '';
+
+        codeInput.focus();
+
       }
+
     });
+
   </script>
+
 </body>
 </html>
