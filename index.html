@@ -146,8 +146,8 @@
         <input
           id="code"
           type="password"
-          inputmode="numeric"
-          maxlength="6"
+          inputmode="text"
+          maxlength="10"
           pattern="[0-9]{6}"
           autocomplete="off"
           aria-label="رمز الدخول"
@@ -217,7 +217,7 @@
 
       e.preventDefault();
 
-      if (codeInput.value === '112008') {
+      if (codeInput.value.trim() === 'احبك') {
 
         document.getElementById('gate').style.display = 'none';
 
